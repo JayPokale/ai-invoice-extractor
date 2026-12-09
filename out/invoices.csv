@@ -1,0 +1,9 @@
+file,status,issues,vendor_name,vendor_tax_id,invoice_number,invoice_date,due_date,currency,subtotal,discount,tax_rate,tax_amount,total,line_item_count
+01_uk_vat.pdf,ok,,Harbour Lane Print Co. Ltd,GB 123 4567 89,HLP-2026-0142,2026-03-14,2026-04-13,GBP,494.00,0.00,20,98.80,592.80,4
+02_us_sales_tax.pdf,ok,,Lone Mesa Office Supply LLC,,LM-58213,2026-03-09,2026-04-08,USD,1324.69,0.00,8.25,109.29,1433.98,5
+03_de_mwst.pdf,ok,,Nordlicht Werkstatt GmbH,DE123456789,RE-2026-0317,2026-02-03,2026-02-17,EUR,1658.60,0.00,19,315.13,1973.73,4
+04_in_gst.pdf,ok,,Sahyadri Office Systems Pvt. Ltd.,27ABCDE1234F1Z5,SOS/2025-26/0891,2026-01-05,2026-02-04,INR,153100.00,0.00,18,27558.00,180658.00,4
+05_au_multipage.pdf,ok,,Cobalt Ridge Electrical Wholesale Pty Ltd,12 345 678 901,CR-104877,2026-02-12,2026-03-14,AUD,13730.95,0.00,10,1373.10,15104.05,40
+06_ca_discount.pdf,ok,,Maple Hollow Coffee Roasters Inc.,123456789 RT0001,MH-2026-077,2026-02-20,2026-03-22,CAD,1799.98,180.00,5,81.00,1700.98,5
+07_uk_arithmetic_error.pdf,needs_review,"line items add up to 1240.00, but the subtotal is 1300.00",Thistle & Pine Cleaning Services Ltd,GB 987 6543 21,INV-3381,2026-02-28,2026-03-14,GBP,1300.00,0.00,20,260.00,1560.00,4
+08_nz_missing_date.pdf,needs_review,missing invoice_date,Orchard Byte Web Services Ltd,123-456-789,OB-0219,,,NZD,831.50,0.00,15,124.73,956.23,3

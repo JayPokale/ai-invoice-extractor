@@ -1,0 +1,70 @@
+file,invoice_number,line,description,quantity,unit_price,amount
+01_uk_vat.pdf,HLP-2026-0142,1,"A5 flyers, 350gsm silk, double-sided",2000,0.085,170.00
+01_uk_vat.pdf,HLP-2026-0142,2,"Business cards, 400gsm matt",500,0.12,60.00
+01_uk_vat.pdf,HLP-2026-0142,3,Roller banner 850 x 2000 mm,2,64.50,129.00
+01_uk_vat.pdf,HLP-2026-0142,4,Design and artwork setup (hours),3,45.00,135.00
+02_us_sales_tax.pdf,LM-58213,1,"Copy paper, letter, 10-ream case",6,54.99,329.94
+02_us_sales_tax.pdf,LM-58213,2,"Black toner cartridge, high yield",4,89.50,358.00
+02_us_sales_tax.pdf,LM-58213,3,Ergonomic mesh office chair,2,249.00,498.00
+02_us_sales_tax.pdf,LM-58213,4,"Desk organizer set, bamboo",5,18.75,93.75
+02_us_sales_tax.pdf,LM-58213,5,Delivery and setup,1,45.00,45.00
+03_de_mwst.pdf,RE-2026-0317,1,Montage Regalsystem Lager,2.5,68.00,170.00
+03_de_mwst.pdf,RE-2026-0317,2,Stahlregal 2000 x 1000 mm,4,289.90,1159.60
+03_de_mwst.pdf,RE-2026-0317,3,Fachboden verzinkt,12,24.50,294.00
+03_de_mwst.pdf,RE-2026-0317,4,Anfahrtspauschale,1,35.00,35.00
+04_in_gst.pdf,SOS/2025-26/0891,1,"Modular workstation, 2-seater",4,18500.00,74000.00
+04_in_gst.pdf,SOS/2025-26/0891,2,Mid-back office chair,8,6250.00,50000.00
+04_in_gst.pdf,SOS/2025-26/0891,3,"Steel storage cabinet, 4-shelf",2,12800.00,25600.00
+04_in_gst.pdf,SOS/2025-26/0891,4,Installation charges,1,3500.00,3500.00
+05_au_multipage.pdf,CR-104877,1,"Twin & earth cable 2.5mm, 100 m roll",6,189.00,1134.00
+05_au_multipage.pdf,CR-104877,2,"Twin & earth cable 1.5mm, 100 m roll",4,139.00,556.00
+05_au_multipage.pdf,CR-104877,3,"Building wire 6mm, 100 m roll",2,248.50,497.00
+05_au_multipage.pdf,CR-104877,4,"Rigid conduit 20mm, 4 m length",40,6.40,256.00
+05_au_multipage.pdf,CR-104877,5,"Rigid conduit 25mm, 4 m length",25,8.90,222.50
+05_au_multipage.pdf,CR-104877,6,"Flexible conduit 20mm, 25 m coil",3,32.75,98.25
+05_au_multipage.pdf,CR-104877,7,"Conduit saddles 20mm, pack of 50",6,11.20,67.20
+05_au_multipage.pdf,CR-104877,8,"Double power point, white",48,12.75,612.00
+05_au_multipage.pdf,CR-104877,9,"Single power point, white",20,9.80,196.00
+05_au_multipage.pdf,CR-104877,10,Weatherproof double power point,6,38.60,231.60
+05_au_multipage.pdf,CR-104877,11,USB-C double power point,12,44.90,538.80
+05_au_multipage.pdf,CR-104877,12,"Light switch, 1 gang",30,7.15,214.50
+05_au_multipage.pdf,CR-104877,13,"Light switch, 2 gang",18,9.60,172.80
+05_au_multipage.pdf,CR-104877,14,"Light switch, 3 gang",6,12.40,74.40
+05_au_multipage.pdf,CR-104877,15,"Dimmer switch, LED compatible",8,39.95,319.60
+05_au_multipage.pdf,CR-104877,16,"LED downlight 10W, warm white",60,18.50,1110.00
+05_au_multipage.pdf,CR-104877,17,"LED downlight 13W, cool white",24,21.20,508.80
+05_au_multipage.pdf,CR-104877,18,"LED batten 1200mm, 40W",16,54.30,868.80
+05_au_multipage.pdf,CR-104877,19,LED panel 600 x 600mm,10,86.00,860.00
+05_au_multipage.pdf,CR-104877,20,"Exit sign, LED maintained",4,118.00,472.00
+05_au_multipage.pdf,CR-104877,21,"Emergency light, recessed",8,92.40,739.20
+05_au_multipage.pdf,CR-104877,22,"Smoke alarm 240V, interconnectable",9,46.80,421.20
+05_au_multipage.pdf,CR-104877,23,"Exhaust fan 250mm, ducted",5,72.40,362.00
+05_au_multipage.pdf,CR-104877,24,"Ceiling fan 1300mm, white",3,189.00,567.00
+05_au_multipage.pdf,CR-104877,25,RCD safety switch 40A,6,64.00,384.00
+05_au_multipage.pdf,CR-104877,26,"Circuit breaker 16A, 1 pole",14,14.30,200.20
+05_au_multipage.pdf,CR-104877,27,"Circuit breaker 20A, 1 pole",10,14.30,143.00
+05_au_multipage.pdf,CR-104877,28,"Circuit breaker 32A, 3 pole",2,58.90,117.80
+05_au_multipage.pdf,CR-104877,29,"Main switch 63A, 3 pole",1,46.20,46.20
+05_au_multipage.pdf,CR-104877,30,"Distribution board, 36 pole",1,312.00,312.00
+05_au_multipage.pdf,CR-104877,31,"Junction box, IP66",15,11.45,171.75
+05_au_multipage.pdf,CR-104877,32,"Cable ties 300mm, pack of 100",10,8.20,82.00
+05_au_multipage.pdf,CR-104877,33,"Insulation tape, assorted 10 pack",5,9.95,49.75
+05_au_multipage.pdf,CR-104877,34,"Wall plate, blank",12,3.90,46.80
+05_au_multipage.pdf,CR-104877,35,"Data outlet, Cat6, single",20,14.60,292.00
+05_au_multipage.pdf,CR-104877,36,"Cat6 cable, 305 m box",2,265.00,530.00
+05_au_multipage.pdf,CR-104877,37,"Patch lead Cat6, 2 m",20,4.75,95.00
+05_au_multipage.pdf,CR-104877,38,"Earth stake, 1.2 m copper",2,27.80,55.60
+05_au_multipage.pdf,CR-104877,39,"Cable lugs 16mm, pack of 10",3,13.40,40.20
+05_au_multipage.pdf,CR-104877,40,"Delivery to site, Geelong metro",1,65.00,65.00
+06_ca_discount.pdf,MH-2026-077,1,"House blend whole bean, 5 lb bag",12,62.00,744.00
+06_ca_discount.pdf,MH-2026-077,2,"Single origin Ethiopia, 5 lb bag",6,78.50,471.00
+06_ca_discount.pdf,MH-2026-077,3,"Decaf Colombia, 2 lb bag",8,31.25,250.00
+06_ca_discount.pdf,MH-2026-077,4,"Paper cups 12 oz, case of 1000",3,95.00,285.00
+06_ca_discount.pdf,MH-2026-077,5,Espresso machine descaling kit,2,24.99,49.98
+07_uk_arithmetic_error.pdf,INV-3381,1,"Office cleaning, February (20 visits)",20,42.00,840.00
+07_uk_arithmetic_error.pdf,INV-3381,2,"Window cleaning, external",1,180.00,180.00
+07_uk_arithmetic_error.pdf,INV-3381,3,"Carpet deep clean, meeting rooms",2,95.00,190.00
+07_uk_arithmetic_error.pdf,INV-3381,4,Consumables and supplies,1,30.00,30.00
+08_nz_missing_date.pdf,OB-0219,1,"Website hosting, 12 months",1,360.00,360.00
+08_nz_missing_date.pdf,OB-0219,2,SSL certificate renewal,1,89.00,89.00
+08_nz_missing_date.pdf,OB-0219,3,Content updates (hours),4.5,85.00,382.50
