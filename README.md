@@ -99,7 +99,7 @@ The connection to your own systems is set up per client. This demo stops at the 
 
 The same approach works for receipts, purchase orders, delivery notes, bank statements and other forms. Each one needs its own field list, instructions and checks.
 
-**Contact:** [jaypokale.me](https://jaypokale.me)
+**Contact:** [jaypokale.me/automation](https://jaypokale.me/automation)
 
 ---
 
